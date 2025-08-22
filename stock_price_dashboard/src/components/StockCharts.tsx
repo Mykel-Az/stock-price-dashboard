@@ -16,7 +16,7 @@ export default function StockChart({ symbol, days = 30 }: StockChartProps) {
     queryFn: () => fetchStockHistory(symbol, 'D', from, now),
     staleTime: 1000 * 60 * 10,
     retry: false,
-    enabled: true // You can set this to false to disable charts if API doesn't support it
+    enabled: false // You can set this to true if using a paid plan
   });
 
   if (isLoading) {
